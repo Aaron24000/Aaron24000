@@ -1,29 +1,25 @@
-### Hi there, I'm [Aaron Nobles][website] 👋
+# Hi, I'm Aaron Nobles.
 
-## I'm an IT Professional, computer geek and networking enthusiast!
+**Lead Network Engineer | Enterprise Networking | SD-WAN | Hybrid Cloud**
 
-- 👯 I’m looking to collaborate with other content creators
-- 🥅 2024 Goals: Become DevNet certified, learn Network automation using Python, get CCNP ENCOR
-- ⚡ Fun fact: I love to go to the gym
+I design, implement, and troubleshoot enterprise networks. At CBTS, my work spans technical scoping, network architecture, deployment, and production support, with a focus on routing, SD-WAN, VPN connectivity, and network security.
 
-### Connect with me:
+My experience includes designing and building a dual-hub SD-WAN architecture for a 200-location enterprise, connecting branch networks to AWS and on-premises infrastructure.
 
-[<img align="left" alt="aaronnobles.com" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="Aaron L Nobles" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+## Current Focus
 
-<br />
+I'm expanding my hands-on experience in **data center networking**, **Microsoft Azure**, and **infrastructure as code with Terraform** through personal lab projects.
 
-### Languages and Tools:
+I'm building a collection of network designs, configurations, and project documentation here—with an emphasis on explaining design decisions, validating connectivity, and documenting troubleshooting rather than just sharing finished configurations.
 
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" alt="AWS" width="26px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Amazon_Web_Services_Logo.svg/1280px-Amazon_Web_Services_Logo.svg.png" />
+## Technical Background
 
-<br />
-<br />
+- **Routing & Connectivity:** BGP, OSPF, SD-WAN, MPLS, IPsec, site-to-site VPNs
+- **Network Platforms:** Fortinet, Cisco Meraki
+- **Cloud & Tools:** AWS, Wireshark, Lucidchart
 
----
+## Connect With Me
 
-[website]: http://www.aaronnobles.com
-[linkedin]: https://www.linkedin.com/in/aaronlnobles/
+[Portfolio](https://www.aaronnobles.com/) | [LinkedIn](https://www.linkedin.com/in/aaronlnobles/)
+
+Outside of tech, I enjoy going to the gym.
